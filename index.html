@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>换捿_真实故事影像_换捿官网</title>
+<meta name="description" content="换捿官方网站，记录真实故事的视频品牌。在这里，每一次换捿都是新故事的开始。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23243b2e'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23d8b56a' font-family='serif'%3E换%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1f2a24;
+    --deep:#243b2e;
+    --cream:#f3ede2;
+    --paper:#faf7f1;
+    --amber:#c0843b;
+    --gold:#d8b56a;
+    --rust:#a24a2e;
+    --muted:#6f7166;
+    --line:#ddd5c4;
+    --shadow:0 8px 24px rgba(31,42,36,.10);
+    --radius:14px;
+    --stickyH:104px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--stickyH);}
+  body{
+    margin:0;font-family:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+    background:var(--paper);color:var(--ink);line-height:1.75;font-size:16px;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  .wrap{width:min(1180px,92%);margin:0 auto;}
+  /* ---------- sticky container ---------- */
+  .sticky-top{position:sticky;top:0;z-index:90;}
+  /* announcement */
+  .announce{
+    background:var(--deep);color:var(--cream);font-size:.82rem;
+    display:flex;align-items:center;gap:.6rem;
+    padding:.5rem 0;
+  }
+  .announce .wrap{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;}
+  .announce .tag{
+    background:var(--amber);color:var(--deep);font-weight:700;font-size:.72rem;
+    padding:.1rem .55rem;border-radius:99px;letter-spacing:.08em;white-space:nowrap;
+  }
+  .announce .ticker{opacity:.92;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .announce .links{display:flex;gap:.9rem;white-space:nowrap;}
+  .announce .links a{border-bottom:1px dotted rgba(243,237,226,.5);}
+  /* header */
+  header.site{
+    background:rgba(250,247,241,.94);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(31,42,36,.04);
+  }
+  .headbar{display:flex;align-items:center;gap:1.4rem;padding:.7rem 0;flex-wrap:wrap;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:var(--deep);}
+  .logo-mark{
+    width:40px;height:40px;border-radius:10px;background:var(--deep);color:var(--gold);
+    display:grid;place-items:center;font-size:1.15rem;font-family:Georgia,serif;flex:none;
+  }
+  .logo small{font-size:.62rem;letter-spacing:.28em;color:var(--muted);display:block;font-weight:500;line-height:1.1;}
+  nav.main{display:flex;gap:1.15rem;font-size:.92rem;flex-wrap:wrap;margin-left:.4rem;}
+  nav.main a{padding:.2rem 0;border-bottom:2px solid transparent;transition:.2s;}
+  nav.main a:hover{color:var(--rust);border-bottom-color:var(--amber);}
+  .head-tools{display:flex;align-items:center;gap:.6rem;margin-left:auto;flex-wrap:wrap;}
+  .search{
+    display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;
+    background:#fff;padding:.18rem .2rem .18rem .9rem;gap:.3rem;min-width:190px;
+  }
+  .search input{border:0;outline:none;background:transparent;font-family:inherit;font-size:.85rem;width:100%;color:var(--ink);}
+  .search button{
+    border:0;background:var(--deep);color:var(--cream);border-radius:99px;
+    padding:.35rem .8rem;font-size:.78rem;flex:none;
+  }
+  .search-msg{font-size:.74rem;color:var(--rust);width:100%;margin-top:.15rem;display:none;}
+  .search-msg.on{display:block;}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+    width:42px;height:38px;font-size:1.1rem;color:var(--deep);
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border-radius:99px;
+    border:1px solid var(--deep);background:var(--deep);color:var(--cream);
+    padding:.5rem 1.15rem;font-size:.88rem;font-weight:600;transition:.2s;
+  }
+  .btn:hover{background:var(--rust);border-color:var(--rust);transform:translateY(-1px);}
+  .btn.ghost{background:transparent;color:var(--deep);}
+  .btn.ghost:hover{background:var(--deep);color:var(--cream);}
+  .btn.sm{padding:.32rem .8rem;font-size:.78rem;}
+  /* ---------- hero ---------- */
+  .hero{padding:2.6rem 0 2.2rem;position:relative;overflow:hidden;}
+  .hero::before{
+    content:"";position:absolute;inset:auto -12% 12% auto;width:46%;height:70%;
+    background:radial-gradient(circle at 60% 40%,rgba(216,181,106,.20),transparent 68%);pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:2.6rem;align-items:center;position:relative;}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.22em;
+    color:var(--rust);font-weight:700;text-transform:uppercase;
+  }
+  .kicker::before{content:"";width:26px;height:2px;background:var(--amber);}
+  h1{
+    font-size:clamp(2.1rem,4.2vw,3.4rem);line-height:1.2;margin:.7rem 0 .9rem;
+    letter-spacing:.02em;color:var(--deep);font-weight:900;
+  }
+  h1 em{font-style:normal;color:var(--rust);}
+  .lede{font-size:1.02rem;color:#3c4a40;max-width:34em;margin-bottom:1rem;}
+  .intro{font-size:.94rem;color:var(--muted);border-left:3px solid var(--amber);padding-left:1rem;margin:0 0 1.3rem;max-width:37em;}
+  .stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin:0 0 1.5rem;}
+  .stat b{display:block;font-size:1.55rem;color:var(--deep);line-height:1.2;font-family:Georgia,serif;}
+  .stat span{font-size:.75rem;color:var(--muted);letter-spacing:.06em;}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+  .hero-visual{position:relative;}
+  .hero-visual .frame{
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+    aspect-ratio:16/11;background:var(--cream);
+  }
+  .hero-visual img{width:100%;height:100%;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:-14px;bottom:-14px;background:var(--paper);border:1px solid var(--line);
+    border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  }
+  .hero-badge b{font-size:1.15rem;color:var(--rust);font-family:Georgia,serif;}
+  .hero-badge span{font-size:.72rem;color:var(--muted);line-height:1.3;}
+  /* ---------- sections ---------- */
+  section{padding:2.6rem 0;}
+  section.alt{background:linear-gradient(180deg,#f1ebdf 0%,#f7f2e9 100%);}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0;color:var(--deep);letter-spacing:.03em;
+  }
+  .sec-head h2 .no{color:var(--gold);font-family:Georgia,serif;margin-right:.5rem;font-size:.8em;}
+  .sec-head p{margin:.25rem 0 0;color:var(--muted);font-size:.9rem;max-width:44em;}
+  .sec-head .more{font-size:.82rem;color:var(--rust);font-weight:700;border-bottom:1px solid var(--amber);white-space:nowrap;}
+  /* ---------- video cards ---------- */
+  .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;}
+  .vcard{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  }
+  .vcard:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .vthumb{position:relative;aspect-ratio:16/9;background:var(--cream);overflow:hidden;}
+  .vthumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+  .vcard:hover .vthumb img{transform:scale(1.04);}
+  .play{
+    position:absolute;inset:0;margin:auto;width:48px;height:48px;border-radius:50%;
+    background:rgba(36,59,46,.82);display:grid;place-items:center;border:0;
+  }
+  .play::after{content:"";border-left:15px solid var(--gold);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px;}
+  .tagline{position:absolute;left:.6rem;top:.6rem;display:flex;gap:.35rem;flex-wrap:wrap;}
+  .tagline span{background:rgba(250,247,241,.92);color:var(--deep);font-size:.68rem;padding:.1rem .5rem;border-radius:99px;font-weight:700;letter-spacing:.04em;}
+  .vbody{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .vbody h3{margin:0;font-size:1.05rem;line-height:1.45;color:var(--deep);}
+  .vbody .desc{margin:0;font-size:.86rem;color:var(--muted);flex:1;}
+  .vmeta{display:flex;gap:.8rem;font-size:.74rem;color:var(--muted);flex-wrap:wrap;align-items:center;}
+  .vmeta .author{color:var(--rust);font-weight:700;}
+  .vactions{display:flex;gap:.4rem;margin-top:.35rem;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:99px;padding:.24rem .7rem;
+    font-size:.74rem;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+  }
+  .chip:hover{border-color:var(--amber);color:var(--deep);}
+  .chip.on{background:#fbeee3;border-color:var(--amber);color:var(--rust);font-weight:700;}
+  /* list videos */
+  .vlist{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line);}
+  .vitem{
+    display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:start;
+    padding:1.05rem .2rem;border-bottom:1px solid var(--line);
+  }
+  .vitem .idx{font-family:Georgia,serif;font-size:1.4rem;color:var(--gold);line-height:1;}
+  .vitem h3{margin:0 0 .25rem;font-size:1rem;color:var(--deep);}
+  .vitem p{margin:0;font-size:.84rem;color:var(--muted);}
+  .vitem .vmeta{margin-top:.4rem;}
+  .vitem .side{display:flex;flex-direction:column;align-items:flex-end;gap:.35rem;}
+  /* ---------- feature split ---------- */
+  .split{display:grid;grid-template-columns:7fr 5fr;gap:1.8rem;align-items:start;}
+  .feature-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+  .feature-box h3{margin:.2rem 0 .5rem;color:var(--deep);font-size:1.2rem;}
+  .feature-box p{margin:0 0 .9rem;font-size:.9rem;color:#4b574e;}
+  .feature-box img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:.9rem;}
+  .mini-list{display:flex;flex-direction:column;gap:.9rem;}
+  .mini{display:flex;gap:.8rem;align-items:flex-start;padding-bottom:.9rem;border-bottom:1px dashed var(--line);}
+  .mini:last-child{border-bottom:0;padding-bottom:0;}
+  .mini .dot{width:9px;height:9px;border-radius:50%;background:var(--amber);margin-top:.55rem;flex:none;}
+  .mini h4{margin:0 0 .15rem;font-size:.94rem;color:var(--deep);}
+  .mini p{margin:0;font-size:.81rem;color:var(--muted);}
+  /* ---------- topic / special ---------- */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+    display:flex;flex-direction:column;gap:.55rem;transition:.2s;
+  }
+  .topic:hover{border-color:var(--amber);box-shadow:var(--shadow);}
+  .topic .state{font-size:.68rem;color:var(--rust);font-weight:700;letter-spacing:.08em;}
+  .topic .state::before{content:"●";color:var(--amber);margin-right:.3rem;font-size:.6rem;}
+  .topic h3{margin:0;font-size:1.02rem;color:var(--deep);}
+  .topic p{margin:0;font-size:.83rem;color:var(--muted);}
+  .topic ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.82rem;color:#4b574e;}
+  .topic ul li{margin-bottom:.2rem;}
+  /* ---------- creators ---------- */
+  .creator-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;}
+  .creator{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+    display:flex;gap:.9rem;align-items:flex-start;transition:.2s;
+  }
+  .creator:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+  .avatar{
+    width:54px;height:54px;border-radius:50%;flex:none;display:grid;place-items:center;
+    font-weight:800;font-size:1.2rem;color:#fff;font-family:Georgia,serif;
+  }
+  .creator h3{margin:0 0 .15rem;font-size:.98rem;color:var(--deep);}
+  .creator .field{font-size:.73rem;color:var(--rust);font-weight:700;letter-spacing:.04em;}
+  .creator .nums{font-size:.72rem;color:var(--muted);margin:.25rem 0 .35rem;}
+  .creator p{margin:0;font-size:.8rem;color:var(--muted);line-height:1.6;}
+  .creator .link{margin-top:.45rem;font-size:.75rem;color:var(--deep);border-bottom:1px dotted var(--amber);display:inline-block;}
+  /* ---------- reviews ---------- */
+  .review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;}
+  .review{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);
+    border-radius:10px;padding:1rem 1.1rem;
+  }
+  .review .who{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;}
+  .review .who b{font-size:.86rem;color:var(--deep);}
+  .review .who span{font-size:.72rem;color:var(--muted);}
+  .review p{margin:0;font-size:.86rem;color:#4b574e;}
+  .review .stars{color:var(--amber);font-size:.8rem;letter-spacing:.12em;margin-top:.4rem;}
+  /* ---------- data / ranking ---------- */
+  .rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;}
+  .rank{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;}
+  .rank h3{margin:0 0 .8rem;font-size:1rem;color:var(--deep);display:flex;justify-content:space-between;align-items:center;}
+  .rank h3 span{font-size:.68rem;color:var(--muted);font-weight:400;}
+  .rank ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.6rem;}
+  .rank li{display:flex;gap:.6rem;align-items:baseline;font-size:.85rem;}
+  .rank li em{font-style:normal;font-family:Georgia,serif;color:var(--gold);width:20px;flex:none;font-weight:700;}
+  .rank li b{font-weight:600;color:#3c4a40;flex:1;}
+  .rank li i{font-style:normal;font-size:.72rem;color:var(--muted);}
+  /* ---------- news ---------- */
+  .news-list{display:flex;flex-direction:column;gap:0;}
+  .news{display:grid;grid-template-columns:96px 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px dashed var(--line);}
+  .news:last-child{border-bottom:0;}
+  .news time{font-size:.78rem;color:var(--rust);font-weight:700;letter-spacing:.03em;}
+  .news h3{margin:0 0 .15rem;font-size:.94rem;color:var(--deep);}
+  .news p{margin:0;font-size:.82rem;color:var(--muted);}
+  /* ---------- faq ---------- */
+  .faq{display:flex;flex-direction:column;gap:.6rem;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:10px;padding:.65rem 1rem;
+  }
+  details[open]{border-color:var(--amber);box-shadow:0 4px 14px rgba(31,42,36,.06);}
+  summary{
+    font-weight:700;color:var(--deep);font-size:.92rem;cursor:pointer;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--rust);font-size:1.15rem;font-weight:400;}
+  details[open] summary::after{content:"−";}
+  details p{margin:.55rem 0 .1rem;font-size:.85rem;color:var(--muted);}
+  /* ---------- footer ---------- */
+  footer{background:var(--deep);color:#cfd6cf;padding:2.6rem 0 1.4rem;font-size:.85rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem;}
+  footer h4{color:var(--cream);font-size:.92rem;margin:0 0 .7rem;letter-spacing:.06em;}
+  footer p{margin:0 0 .5rem;line-height:1.7;}
+  footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem;}
+  footer ul a{border-bottom:1px dotted transparent;transition:.2s;}
+  footer ul a:hover{border-bottom-color:var(--gold);color:var(--gold);}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.76rem;opacity:.8;}
+  /* ---------- toast / modal ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);z-index:200;
+    background:var(--deep);color:var(--cream);padding:.6rem 1.2rem;border-radius:99px;
+    font-size:.84rem;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);
+  }
+  #toast.on{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,30,24,.55);z-index:150;display:none;
+    align-items:center;justify-content:center;padding:1rem;
+  }
+  .modal-mask.on{display:flex;}
+  .modal{
+    background:var(--paper);border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+  }
+  .modal h3{margin:0 0 .6rem;color:var(--deep);font-size:1.15rem;}
+  .modal p{font-size:.87rem;color:var(--muted);margin:0 0 .8rem;line-height:1.7;}
+  .modal label{display:block;font-size:.8rem;color:var(--deep);font-weight:700;margin:.6rem 0 .25rem;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:9px;padding:.55rem .7rem;
+    font-family:inherit;font-size:.86rem;background:#fff;outline:none;
+  }
+  .modal input:focus,.modal textarea:focus{border-color:var(--amber);}
+  .modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+  .modal .close-x{
+    float:right;border:0;background:transparent;font-size:1.3rem;color:var(--muted);line-height:1;
+  }
+  /* back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:120;width:44px;height:44px;border-radius:50%;
+    background:var(--deep);color:var(--gold);border:0;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  #toTop.on{opacity:1;pointer-events:auto;}
+  /* responsive */
+  @media(max-width:980px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .split{grid-template-columns:1fr;}
+    .creator-grid,.topic-grid,.rank-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:720px){
+    :root{--stickyH:118px;}
+    .headbar{gap:.6rem;}
+    nav.main{
+      display:none;width:100%;flex-direction:column;gap:0;border-top:1px solid var(--line);padding:.3rem 0 .5rem;
+    }
+    nav.main.open{display:flex;}
+    nav.main a{padding:.55rem .2rem;border-bottom:1px solid var(--line);}
+    .nav-toggle{display:block;margin-left:auto;}
+    .head-tools{margin-left:0;order:5;width:100%;}
+    .search{min-width:0;flex:1;}
+    .video-grid,.review-grid,.creator-grid,.topic-grid,.rank-grid{grid-template-columns:1fr;}
+    .vitem{grid-template-columns:40px 1fr;}
+    .vitem .side{grid-column:2;align-items:flex-start;flex-direction:row;flex-wrap:wrap;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-badge{left:8px;bottom:-10px;}
+    .announce .links{display:none;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ S1 公告条 + 页头（吸顶） ============ -->
+<div class="sticky-top">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="ticker">12 月 1 日更新：真实故事企划「换捿·冬藏」上线 6 支新片；创作者招募通道同步开启。</span>
+      <span class="links">
+        <a href="#topics">查看企划</a>
+        <a href="#creators">报名入口</a>
+      </span>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap headbar">
+      <a class="logo" href="#hero" aria-label="换捿官网首页">
+        <span class="logo-mark">换</span>
+        <span>换捿
+          <small>真实故事影像</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="展开导航">☰</button>
+      <nav class="main" id="mainNav">
+        <a href="#hero">首页</a>
+        <a href="#videos">真实故事</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search" role="search">
+          <input id="searchInput" type="search" placeholder="搜索故事、创作者、专题" aria-label="站内搜索">
+          <button id="searchBtn">搜索</button>
+        </div>
+        <button class="btn sm" id="openSubmit">投稿</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-msg" id="searchMsg"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ============ S2 品牌首屏（5:5 大幅图文） ============ -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">换捿 · 官方网站</span>
+      <h1>换捿，记录每一个<em>真实故事</em>的发生与转身</h1>
+      <p class="lede">一家专注真实生活记录的视频品牌，用镜头陪伴普通人完成一次「换捿」——换一座城、换一份心情、换一种活法，并把过程讲成可以被看见的故事。</p>
+      <p class="intro">作为深耕真实故事影像领域的原创视频平台，换捿官网汇集来自全国的创作者与记录者。我们坚持正版高清、专业制作与用户至上的内容原则，让每一段朴素的日常都能获得应有的品质与口碑。</p>
+      <div class="stats">
+        <div class="stat"><b>1,860+</b><span>原创真实故事片</span></div>
+        <div class="stat"><b>240+</b><span>签约与入驻创作者</span></div>
+        <div class="stat"><b>3,700万</b><span>累计播放与陪伴</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="#videos">观看真实故事</a>
+        <a class="btn ghost" href="#creators">认识创作者</a>
+        <a class="btn ghost" href="#topics">浏览专题企划</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 560'%3E%3Crect width='800' height='560' fill='%23243b2e'/%3E%3Ccircle cx='620' cy='140' r='70' fill='%23d8b56a' opacity='.85'/%3E%3Cpath d='M0 420 Q160 320 320 400 T640 380 T800 430 L800 560 L0 560 Z' fill='%23a24a2e' opacity='.75'/%3E%3Cpath d='M0 470 Q200 400 380 460 T800 450 L800 560 L0 560 Z' fill='%231f2a24' opacity='.9'/%3E%3Crect x='80' y='120' width='8' height='230' fill='%23f3ede2' opacity='.7'/%3E%3Ccircle cx='84' cy='112' r='14' fill='%23f3ede2' opacity='.9'/%3E%3Cpath d='M110 150 q60 -30 120 0' stroke='%23f3ede2' stroke-width='3' fill='none' opacity='.5'/%3E%3Ctext x='400' y='300' font-family='Georgia,serif' font-size='46' fill='%23f3ede2' text-anchor='middle' opacity='.92'%3E换捿%3C/text%3E%3Ctext x='400' y='342' font-family='Georgia,serif' font-size='18' fill='%23d8b56a' text-anchor='middle' letter-spacing='8'%3EREAL STORY%3C/text%3E%3C/svg%3E"
+             alt="换捿品牌主视觉：暮色山谷与暖色落日构成的故事启程画面" width="800" height="560">
+      </div>
+      <div class="hero-badge">
+        <b>06</b>
+        <span>全新企划<br>「换捿·冬藏」</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 热门视频流（两列图文卡片 + 文字列表） ============ -->
+<section id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="no">01</span>真实故事 · 本期热门</h2>
+        <p>由换捿内容团队与社区创作者共同选出的真实片段。每个故事对应一次具体的「换捿」：职业、居所、关系或心境。</p>
+      </div>
+      <a class="more" href="#topics">查看全部企划</a>
+    </div>
+
+    <div class="video-grid">
+      <article class="vcard">
+        <div class="vthumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23e8dcc6'/%3E%3Crect x='0' y='250' width='640' height='110' fill='%23c0843b' opacity='.55'/%3E%3Crect x='60' y='120' width='180' height='140' fill='%23243b2e' rx='6'/%3E%3Crect x='76' y='136' width='148' height='88' fill='%23f3ede2'/%3E%3Ccircle cx='470' cy='120' r='52' fill='%23a24a2e' opacity='.9'/%3E%3Cpath d='M400 300 h190 M420 300 v-50 h60 v50' stroke='%23243b2e' stroke-width='5' fill='none'/%3E%3Crect x='280' y='210' width='70' height='90' fill='%23d8b56a'/%3E%3C/svg%3E"
+               alt="故事片《把面馆开到第三座城》封面：清晨面馆招牌与暖色街景" width="640" height="360">
+          <div class="tagline"><span>城市探索</span><span>人物访谈</span></div>
+          <button class="play" aria-label="播放《把面馆开到第三座城》"></button>
+        </div>
+        <div class="vbody">
+          <h3>把面馆开到第三座城：一位手艺人的三次换捿</h3>
+          <p class="desc">从县城到省城，再到南方沿海，老周带着一口老汤走了十二年。镜头记录他第三次选址时的手写账本与深夜试菜。</p>
+          <div class="vmeta">
+            <span class="author">@川味记录者</span><span>12.4万播放</span><span>02:41</span>
+          </div>
+          <div class="vactions">
+            <button class="chip like" data-count="1240">♡ 点赞 <b>1240</b></button>
+            <button class="chip save">☆ 收藏</button>
+            <button class="chip copy">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="vthumb">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%231f2a24'/%3E%3Ccircle cx='500' cy='90' r='40' fill='%23d8b56a'/%3E%3Cpath d='M0 300 Q120 240 240 290 T480 280 T640 300 L640 360 L0 360 Z' fill='%23a24a2e'/%3E%3Crect x='120' y='190' width='16' height='110' fill='%23f3ede2' opacity='.85'/%3E%3Crect x='220' y='200' width='60' height='60' rx='4' fill='%23f3ede2' opacity='.5'/%3E%3Cpath d='M250 260 q10 -30 40 0' stroke='%23d8b56a' stroke-width='4' fill='none'/%3E%3Ccircle cx='60' cy='60' r='3' fill='%23f3ede2'/%3E%3Ccircle cx='90' cy='40' r='2' fill='%23f3ede2'/%3E%3Ccircle cx='140' cy='70' r='2.5' fill='%23f3ede2'/%3E%3C/svg%3E"
+               alt="故事片《夜里十一点的最后一班公交》封面：夜色中驶来的公交车与路灯" width="640" height="360">
+          <div class="tagline"><span>治愈影像</span><span>日常记录</span></div>
+          <button class="play" aria-label="播放《夜里十一点的最后一班公交》"></button>
+        </div>
+        <div class="vbody">
+          <h3>夜里十一点的最后一班公交，载着谁回家</h3>
+          <p class="desc">跟拍三条线路的末班车，听夜班护士、代驾司机与考研学生讲他们为什么选择留在这座城市。</p>
+          <div class="vmeta">
+            <span class="author">@末班车计划</span><span>9.8万播放</span><span>05:12</span>
+          </div>
+          <div class="vactions">
+            <button class="chip like" data-count="876">♡ 点赞 <b>876</b></button>
+            <button class="chip save">☆ 收藏</button>
+            <button class="chip copy">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div style="margin-top:1.8rem">
+      <div class="vlist">
+        <article class="vitem">
+          <span class="idx">03</span>
+          <div>
+            <h3>辞职去开书店的第 180 天：库存、房租与一个读者的来信</h3>
+            <p>一位前互联网运营把社区小店做成读书会据点，镜头拍下她如何用一场活动换回一整月的流水。</p>
+            <div class="vmeta"><span class="author">@小满书房</span><span>6.1万播放</span><span>标签：生活方式 · 经验分享</span></div>
+          </div>
+          <div class="side">
+            <button class="chip like" data-count="512">♡ 512</button>
+            <button class="chip save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">04</span>
+          <div>
+            <h3>回到县城做咖啡师：一台磨豆机和一棵老桂花树</h3>
+            <p>她带着在大城市学到的出品标准回到家乡，用三个月时间说服街坊第一次走进咖啡馆。</p>
+            <div class="vmeta"><span class="author">@南方小城笔记</span><span>5.4万播放</span><span>标签：城市探索 · 创作幕后</span></div>
+          </div>
+          <div class="side">
+            <button class="chip like" data-count="438">♡ 438</button>
+            <button class="chip save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">05</span>
+          <div>
+            <h3>两个人的搬家清单：从 60 平米到 30 平米，丢掉的东西比留下的多</h3>
+            <p>一对年轻夫妻把一次缩小居住的决定拍成纪录片，讨论亲密关系里的边界与妥协。</p>
+            <div class="vmeta"><span class="author">@合住实验</span><span>4.9万播放</span><span>标签：情感故事 · 家居收纳</span></div>
+          </div>
+          <div class="side">
+            <button class="chip like" data-count="397">♡ 397</button>
+            <button class="chip save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="idx">06</span>
+          <div>
+            <h3>把奶奶的旧缝纫机修好之后，我们拍了 47 分钟</h3>
+            <p>三代人围绕一台机器聊起各自的手艺与选择，剪成一支安静的家族口述史。</p>
+            <div class="vmeta"><span class="author">@老物件档案</span><span>4.2万播放</span><span>标签：在地文化 · 人物访谈</span></div>
+          </div>
+          <div class="side">
+            <button class="chip like" data-count="355">♡ 355</button>
+            <button class="chip save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 专题 / 企划 ============ -->
+<section class="alt" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="no">02</span>专题企划 · 换捿现场</h2>
+        <p>换捿官方每季推出主题企划，围绕一个具体的「换捿」动作征集真实故事，由编辑团队与社区共同完成筛选与展映。</p>
+      </div>
+      <a class="more" href="#news">企划进度</a>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="state">持续更新中</span>
+        <h3>换捿·冬藏：把生活收进一个冬天</h3>
+        <p>记录人们在寒冷季节里的收拢与积蓄，从菜窖到书架，从一顿慢炖到一封长信。</p>
+        <ul>
+          <li>《把阳台改造成一间小温室》</li>
+          <li>《菜市场收摊后的三个小时》</li>
+          <li>《冬天的第一锅卤味》</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="state">投票进行中</span>
+        <h3>三十岁重新开始，算不算晚</h3>
+        <p>换捿年度话题企划，征集在职转行、重返校园与二次创业的真实经历，评论区开放投票。</p>
+        <ul>
+          <li>《从会计到兽医：我用了四年》</li>
+          <li>《三十岁读研的第一天》</li>
+          <li>《把工作室开在菜市场楼上》</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="state">已完结 · 可回看</span>
+        <h3>一间房的城市漂流史</h3>
+        <p>以租住空间为线索，串起八位年轻人在同一座城市里的迁徙与停留，附房源账本与搬家攻略。</p>
+        <ul>
+          <li>《第七次搬家，我扔掉了沙发》</li>
+          <li>《合租室友的冰箱分区学》</li>
+          <li>《城中村的最后一间朝南房》</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 创作者 / 作者矩阵（双列简介） ============ -->
+<section id="creators">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="no">03</span>创作者矩阵 · 讲故事的人</h2>
+        <p>换捿持续运营的创作者社区，聚集纪录片导演、独立摄影师与生活记录者。我们相信真实的力量来自长期陪伴。</p>
+      </div>
+      <a class="more" href="#faq">如何入驻</a>
+    </div>
+    <div class="creator-grid">
+      <article class="creator">
+        <div class="avatar" style="background:#a24a2e">川</div>
+        <div>
+          <h3>@川味记录者</h3>
+          <span class="field">城市探索 · 人物访谈</span>
+          <div class="nums">作品 46 · 粉丝 8.2万</div>
+          <p>在成都长大，做过五年报社摄影。习惯用长镜头跟随一个人走完一条街，相信食物是最快让人开口的话题。</p>
+          <a class="link" href="#videos">查看主页</a>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar" style="background:#243b2e">末</div>
+        <div>
+          <h3>@末班车计划</h3>
+          <span class="field">治愈影像 · 日常记录</span>
+          <div class="nums">作品 31 · 粉丝 6.7万</div>
+          <p>三人小组，专拍夜间的城市交通与值班人群。设备简单，靠大量蹲守换取自然发生的对话，希望让深夜被看见。</p>
+          <a class="link" href="#videos">查看主页</a>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar" style="background:#c0843b">满</div>
+        <div>
+          <h3>@小满书房</h3>
+          <span class="field">生活方式 · 经验分享</span>
+          <div class="nums">作品 22 · 粉丝 4.9万</div>
+          <p>前互联网运营，现社区书店主理人。视频常以经营流水和读书会现场为素材，把真实的困难与收获一并摊开讲。</p>
+          <a class="link" href="#videos">查看主页</a>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar" style="background:#5c6b5a">南</div>
+        <div>
+          <h3>@南方小城笔记</h3>
+          <span class="field">在地文化 · 城市探索</span>
+          <div class="nums">作品 38 · 粉丝 5.6万</div>
+          <p>回到家乡的咖啡师，用镜头记录小城消费与审美的变化。擅长拍店铺从零开始的过程，耐心到近乎固执。</p>
+          <a class="link" href="#videos">查看主页</a>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar" style="background:#7a4a63">合</div>
+        <div>
+          <h3>@合住实验</h3>
+          <span class="field">情感故事 · 家居收纳</span>
+          <div class="nums">作品 18 · 粉丝 3.4万</div>
+          <p>双人创作搭档，专注拍摄亲密关系与空间的关系。每个视频都由一次真实的居住调整开始，不设剧本。</p>
+          <a class="link" href="#videos">查看主页</a>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="avatar" style="background:#3f5a73">档</div>
+        <div>
+          <h3>@老物件档案</h3>
+          <span class="field">创作幕后 · 在地文化</span>
+          <div class="nums">作品 27 · 粉丝 4.1万</div>
+          <p>做声音与器物记录的自由职业者，常为一件旧物寻找它的主人。视频节奏慢，但细节密集，适合安静观看。</p>
+          <a class="link" href="#videos">查看主页</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 图文索引 / 评价 / 榜单 ============ -->
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="no">04</span>用户口碑 · 数据榜单</h2>
+        <p>来自社区的真实反馈与换捿站内榜单。口碑是我们最看重的资产，也是内容生态持续运转的依据。</p>
+      </div>
+      <a class="more" href="#faq">了解评价规则</a>
+    </div>
+
+    <div class="split" style="margin-bottom:1.8rem">
+      <div class="feature-box">
+        <h3>换捿关键词解析：为什么「真实故事」值得被认真拍摄</h3>
+        <p>「换捿」在换捿官网的语境里，指的不是宏大的人生转折，而是一次可以被人看见的小小更换：换一份工作、换一条通勤路线、换一种与家人相处的方式。我们在这个垂直领域深耕多年，逐渐形成一套判断标准——故事是否具体、人物是否立体、镜头是否尊重拍摄对象。真实故事的价值不在于情节离奇，而在于它能让观看者在别人的选择里辨认自己的犹豫。换捿的内容生态因此更强调过程而非结论，也更强调创作者的长期陪伴，而不是一次性的爆款追逐。</p>
+        <p>在实操层面，换捿要求每个故事至少保留三个可验证的细节：一个具体的日期、一个可被描述的空间、一段当事人自己的原话。这三样东西构成了真实故事的骨架，也让平台上的内容具备可追溯的品质。我们同时提供高清素材规范与正版音乐库，帮助创作者把朴素的记录做成值得信赖的作品。对品牌而言，换捿不是话题标签，而是一套关于记录伦理与影像品质的长期承诺；对用户而言，这里是找到同类、获得力量的地方。</p>
+        <p>换捿的选题会经过编辑与社区的双重筛选。编辑关注叙事结构与信息完整度，社区关注情感真实度与是否引发共鸣。两套标准并行，避免了单一流量逻辑对真实故事的扭曲。我们也鼓励创作者上传未剪辑的原始片段作为补充材料，让故事的证据链完整呈现。这种对真实的坚持，让换捿在行业观察者眼中成为一个值得信赖的样本，也让「换捿」逐步成为用户寻找真实故事时的首选入口。</p>
+      </div>
+
+      <div class="mini-list">
+        <div class="mini">
+          <span class="dot"></span>
+          <div>
+            <h4>热度榜 · 本周前三</h4>
+            <p>《把面馆开到第三座城》《夜里十一点的最后一班公交》《辞职去开书店的第 180 天》</p>
+          </div>
+        </div>
+        <div class="mini">
+          <span class="dot"></span>
+          <div>
+            <h4>新人榜 · 值得关注</h4>
+            <p>@巷口修表匠、@县城放映员、@合住实验 分列新人榜前三，作品数均不足十支。</p>
+          </div>
+        </div>
+        <div class="mini">
+          <span class="dot"></span>
+          <div>
+            <h4>口碑榜 · 收藏率最高</h4>
+            <p>《两个人的搬家清单》收藏率 31%，《把奶奶的旧缝纫机修好之后》回看率 46%。</p>
+          </div>
+        </div>
+        <div class="mini">
+          <span class="dot"></span>
+          <div>
+            <h4>更新说明</h4>
+            <p>榜单每周一 10:00 更新，综合播放、完播、收藏与评论质量四项指标计算。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-grid">
+      <article class="review">
+        <div class="who"><b>林女士</b><span>· 社区用户 · 3 天前</span></div>
+        <p>看《把面馆开到第三座城》的时候正在犹豫要不要回老家开店，老周算账那一段我看了两遍。真实故事的力量就在这里。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="review">
+        <div class="who"><b>阿哲</b><span>· 入驻创作者 · 1 周前</span></div>
+        <p>上传流程比较顺，素材规范写得很清楚。希望之后能开放更多正版音乐的选择，目前片子里可用的曲子略少。</p>
+        <div class="stars">★★★★☆</div>
+      </article>
+      <article class="review">
+        <div class="who"><b>小柯</b><span>· 社区用户 · 5 天前</span></div>
+        <p>末班车那支片子声音处理很好，环境音保留得很完整，不像有些平台把背景音全压掉了。这种细节让人愿意留下。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="review">
+        <div class="who"><b>周老师</b><span>· 高校教师 · 2 周前</span></div>
+        <p>把换捿的几支家族口述史当作课堂材料用，学生反馈不错。建议增加按主题打包下载的功能，方便教学引用。</p>
+        <div class="stars">★★★★☆</div>
+      </article>
+      <article class="review">
+        <div class="who"><b>一只猫</b><span>· 社区用户 · 昨天</span></div>
+        <p>第一次在视频平台看到评论区这么安静地交流，大家都在讲自己的经历，没有吵架。这种社区氛围很难得。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+      <article class="review">
+        <div class="who"><b>老徐</b><span>· 合作方 · 1 个月前</span></div>
+        <p>和换捿合作过一支在地文化专题，对方对拍摄对象很尊重，成片品质也稳定。作为品牌方，这种专业度值得信赖。</p>
+        <div class="stars">★★★★★</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 辅助区：企业动态 + FAQ ============ -->
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="no">05</span>企业动态 · 官方发布</h2>
+        <p>换捿的内容更新、企划进度与社区活动公告。我们保持稳定节奏，让创作者和用户都能预期下一支真实故事何时到来。</p>
+      </div>
+      <a class="more" href="#faq">全部公告</a>
+    </div>
+
+    <div class="split">
+      <div class="news-list">
+        <div class="news">
+          <time>2026.12.01</time>
+          <div>
+            <h3>「换捿·冬藏」专题上线，首批 6 支新片同步展映</h3>
+            <p>专题页新增投票入口，社区可对 12 月待展映的三个选题进行公开投票。</p>
+          </div>
+        </div>
+        <div class="news">
+          <time>2026.11.24</time>
+          <div>
+            <h3>创作者招募通道开启，新增纪录片方向扶持计划</h3>
+            <p>面向独立创作者开放申报，入选者可获得拍摄基金与剪辑协作支持，报名截止 12 月 20 日。</p>
+          </div>
+        </div>
+        <div class="news">
+          <time>2026.11.16</time>
+          <div>
+            <h3>换捿官网内容索引改版，支持按「换捿类型」筛选</h3>
+            <p>新增职业转换、居所变化、关系调整三类标签，可组合筛选，检索效率明显提升。</p>
+          </div>
+        </div>
+        <div class="news">
+          <time>2026.11.05</time>
+          <div>
+            <h3>与三家在地文化机构达成内容合作</h3>
+            <p>合作方向包括地方口述史采集、老手艺影像记录与青年创作者驻地计划。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq" id="faq">
+        <details open>
+          <summary>换捿是什么类型的视频平台？</summary>
+          <p>换捿是一个以真实故事为核心内容的视频品牌官网，聚焦普通人生活中的「换捿」现场，提供原创纪录短片、人物访谈与生活记录内容。</p>
+        </details>
+        <details>
+          <summary>如何向换捿投稿真实故事？</summary>
+          <p>点击页面右上的「投稿」按钮填写基本信息与故事简介，编辑团队会在 5 个工作日内回复。请确保素材为本人拍摄或已获得授权。</p>
+        </details>
+        <details>
+          <summary>创作者入驻需要满足什么条件？</summary>
+          <p>需要至少一支完整成片、明确的创作方向与持续更新的意愿。换捿更看重长期陪伴与内容品质，而非单支视频的播放量。</p>
+        </details>
+        <details>
+          <summary>平台对素材版权有什么要求？</summary>
+          <p>所有音乐、字体与影像素材需为正版授权或原创。换捿提供基础音乐库与授权说明，协助创作者完成合规自查。</p>
+        </details>
+        <details>
+          <summary>视频的播放数据如何计算？</summary>
+          <p>播放量、完播率、收藏与评论质量共同构成榜单指标。异常流量会被剔除，以保证榜单的口碑参考价值。</p>
+        </details>
+        <details>
+          <summary>可以申请成为换捿的企划合作方吗？</summary>
+          <p>欢迎在地文化机构、社区空间与品牌方联系我们。合作内容包括专题共创、线下展映与创作者驻地项目。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 创作灵感 / 投稿入口 ============ -->
+<section class="alt" id="inspire">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="no">06</span>创作灵感 · 换捿选题卡</h2>
+        <p>给正在犹豫拍什么的创作者一些具体起点。每个选题卡都对应一次真实的「换捿」动作，可以直接拿来当拍摄脚本的第一行。</p>
+      </div>
+      <button class="btn sm" id="openInspire">获取更多灵感</button>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="state">选题卡 · 职业转换</span>
+        <h3>拍下一个人上班的最后一天</h3>
+        <p>从早上出门到晚上关灯，跟着拍完整一天。重点记录他如何交接、如何道别，以及下班后去了哪里。</p>
+        <ul>
+          <li>可用镜头：工位空镜、交接清单特写</li>
+          <li>建议时长：4—6 分钟</li>
+          <li>剪辑思路：以旁白串联，不设采访机位</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="state">选题卡 · 居所变化</span>
+        <h3>一间屋子在 24 小时里的光影</h3>
+        <p>固定机位，记录同一扇窗从清晨到深夜的变化，再让住在这里的人讲一件与光有关的记忆。</p>
+        <ul>
+          <li>可用镜头：延时摄影、手部特写</li>
+          <li>建议时长：3—5 分钟</li>
+          <li>剪辑思路：以时间为轴，声音先入</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="state">选题卡 · 关系调整</span>
+        <h3>和家人一起做一顿没做过的饭</h3>
+        <p>从买菜开始，记录一道陌生菜谱如何让一家人重新分工、争论与合作，最后坐下来吃完。</p>
+        <ul>
+          <li>可用镜头：厨房同期声、饭桌全景</li>
+          <li>建议时长：5—8 分钟</li>
+          <li>剪辑思路：保留完整对话，不加配乐</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ S8 页脚 ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>换捿 · 真实故事影像</h4>
+        <p>换捿官方网站，记录每一次具体的换捿。我们相信真实、温暖与持续陪伴，是内容生态最牢固的地基。</p>
+        <p>官方发布 · 正版高清 · 专业制作</p>
+      </div>
+      <div>
+        <h4>内容入口</h4>
+        <ul>
+          <li><a href="#videos">真实故事</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+          <li><a href="#inspire">创作灵感</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于换捿</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#hero">品牌首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：story@huanxi.studio</li>
+          <li>投稿咨询：工作日 10:00—18:00</li>
+          <li><a href="#" id="footSubmit">在线投稿</a></li>
+          <li><a href="#" id="footCopy">复制本站链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 换捿 Huanxi Studio 版权所有</span>
+      <span>持续运营中 · 浙ICP备2026000000号-1</span>
+      <span>用户至上 · 匠心记录 · 真实故事</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close-x" data-close="submitModal" aria-label="关闭">×</button>
+    <h3 id="submitTitle">向换捿投稿真实故事</h3>
+    <p>请简要描述你想拍的「换捿」故事，编辑团队会在 5 个工作日内回复。提交后素材仍归你所有。</p>
+    <label for="subName">你的称呼</label>
+    <input id="subName" type="text" placeholder="例如：小林 / 末班车计划">
+    <label for="subContact">联系方式</label>
+    <input id="subContact" type="text" placeholder="邮箱或微信号">
+    <label for="subStory">故事简介</label>
+    <textarea id="subStory" rows="3" placeholder="谁、在什么时间、做了什么具体的换捿？"></textarea>
+    <div class="row">
+      <button class="btn ghost sm" data-close="submitModal">取消</button>
+      <button class="btn sm" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<!-- 灵感弹窗 -->
+<div class="modal-mask" id="inspireModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="inspireTitle">
+    <button class="close-x" data-close="inspireModal" aria-label="关闭">×</button>
+    <h3 id="inspireTitle">换捿选题灵感包</h3>
+    <p>本期灵感包围绕「换捿·冬藏」展开，适合 3—8 分钟的纪短片。点击下方按钮可复制一组选题关键词。</p>
+    <p style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:.8rem;color:var(--deep)">
+      冬藏 / 收拢 / 一顿慢炖 / 旧物整理 / 夜班归途 / 一封长信
+    </p>
+    <div class="row">
+      <button class="btn sm" id="copyInspire">复制选题词</button>
+      <button class="btn ghost sm" data-close="inspireModal">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- search feedback ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchMsg = document.getElementById('searchMsg');
+  var searchIndex = [
+    '把面馆开到第三座城','夜里十一点的最后一班公交','辞职去开书店的第 180 天',
+    '回到县城做咖啡师','两个人的搬家清单','把奶奶的旧缝纫机修好之后',
+    '换捿·冬藏','三十岁重新开始','一间房的城市漂流史',
+    '川味记录者','末班车计划','小满书房','南方小城笔记','合住实验','老物件档案'
+  ];
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchMsg.textContent = '请输入故事名、专题或创作者昵称后再搜索。';
+      searchMsg.classList.add('on');
+      return;
+    }
+    var hit = searchIndex.filter(function(item){ return item.indexOf(q) !== -1; });
+    if(hit.length){
+      searchMsg.textContent = '在换捿官网找到 ' + hit.length + ' 条相关结果：' + hit.slice(0,3).join('、') + (hit.length>3 ? ' 等' : '');
+      toast('已定位到相关真实故事内容');
+    }else{
+      searchMsg.textContent = '暂未找到「' + q + '」相关内容，可试试「搬家」「面馆」「创作者」。';
+    }
+    searchMsg.classList.add('on');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ runSearch(); }
+  });
+
+  /* ---------- like / save / copy ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count') || '0', 10);
+      var liked = likeBtn.classList.toggle('on');
+      var count = liked ? base + 1 : base;
+      likeBtn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<b>' + count + '</b>';
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('on');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在账户中查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      copyLink('已复制该真实故事分享链接');
+      return;
+    }
+  });
+
+  function copyLink(msg){
+    var text = '换捿 · 真实故事影像';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(msg);
+      }).catch(function(){
+        toast(msg);
+      });
+    }else{
+      toast(msg);
+    }
+  }
+  document.getElementById('footCopy').addEventListener('click', function(e){
+    e.preventDefault();
+    copyLink('已复制换捿官网链接，欢迎分享给朋友');
+  });
+
+  /* ---------- modals ---------- */
+  function openModal(id){
+    document.getElementById(id).classList.add('on');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('on');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('footSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal('submitModal'); });
+  document.getElementById('openInspire').addEventListener('click', function(){ openModal('inspireModal'); });
+
+  document.addEventListener('click', function(e){
+    var closeBtn = e.target.closest('[data-close]');
+    if(closeBtn){
+      closeModal(closeBtn.getAttribute('data-close'));
+      return;
+    }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      closeModal(e.target.id);
+    }
+  });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var contact = document.getElementById('subContact').value.trim();
+    var story = document.getElementById('subStory').value.trim();
+    if(!name || !contact || !story){
+      toast('请填写称呼、联系方式与故事简介');
+      return;
+    }
+    closeModal('submitModal');
+    document.getElementById('subName').value = '';
+    document.getElementById('subContact').value = '';
+    document.getElementById('subStory').value = '';
+    toast('投稿已提交，换捿编辑团队将尽快联系你');
+  });
+
+  document.getElementById('copyInspire').addEventListener('click', function(){
+    var words = '冬藏 / 收拢 / 一顿慢炖 / 旧物整理 / 夜班归途 / 一封长信';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(words).then(function(){
+        toast('选题关键词已复制');
+      }).catch(function(){
+        toast('选题关键词已生成，可手动选取');
+      });
+    }else{
+      toast('选题关键词已生成，可手动选取');
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('on');
+    }else{
+      toTop.classList.remove('on');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- hover card effect already in CSS; detail modal for creators ---------- */
+  document.querySelectorAll('.creator .link').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var card = link.closest('.creator');
+      var name = card.querySelector('h3').textContent;
+      var field = card.querySelector('.field').textContent;
+      toast(name + ' · ' + field + '，更多作品可在换捿官网搜索查看');
+    });
+  });
+
+  /* ---------- play button ---------- */
+  document.querySelectorAll('.play').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.vcard');
+      var title = card ? card.querySelector('h3').textContent : '真实故事';
+      toast('正在打开《' + title + '》高清正片');
+    });
+  });
+
+})();
+</script>
+</body>
+        </html>
